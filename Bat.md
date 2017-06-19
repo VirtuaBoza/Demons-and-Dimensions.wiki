@@ -1,4 +1,6 @@
+## Sprite Sheet
 ![Bat sprite sheet](http://gdurl.com/4n2R)
+
 ## Stats
 AC: 12  
 HP: 1  
