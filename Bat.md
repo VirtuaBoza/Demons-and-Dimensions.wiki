@@ -1,4 +1,4 @@
-![Bat sprite sheet](https://drive.google.com/open?id=0B0P_mVACyezJX3VLUlg2U3pyakE)
+![Bat sprite sheet](http://gdurl.com/4n2R)
 ## Stats
 AC: 12  
 HP: 1  
