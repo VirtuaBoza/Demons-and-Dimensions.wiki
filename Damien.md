@@ -6,10 +6,10 @@ Temperament: Likes to be in charge
 Other: Twin brother to Crystal
 
 ## Character Base Stats
-Class: TBD
-Speed: TBD
-HP: TBD
-Hit Dice: TBD
+Class: TBD  
+Speed: TBD  
+HP: TBD  
+Hit Dice: TBD  
 Ability Scores:
 - STR: TBD
 - DEX: TBD
