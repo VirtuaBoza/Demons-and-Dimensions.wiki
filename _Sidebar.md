@@ -10,8 +10,13 @@
 * Enemies
     * [Bat](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Bat)
 * Items
+    * Armor
+    * Weapons
 * Mechanics
     * [Combat](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Combat)
 * Menus
+* Spells
+    * Attacks
+    * Buffs
 * Story
 * Worlds
