@@ -17,6 +17,7 @@ Ability Scores:
 - INT: 14
 - WIS: 15
 - CHA: 14
+
 Throw Proficiencies: WIS, CHA
 
 ## Starting Equipment
