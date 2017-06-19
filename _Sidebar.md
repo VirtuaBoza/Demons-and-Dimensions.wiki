@@ -1,3 +1,4 @@
 [Home](https://github.com/VirtuaBoza/DD/wiki)
 * Characters
     * Player Characters
+      * [Crystal](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Crystal)
