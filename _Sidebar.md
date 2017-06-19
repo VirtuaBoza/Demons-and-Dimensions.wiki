@@ -2,3 +2,4 @@
 * Characters
     * Player Characters
       * [Crystal](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Crystal)
+      * [Damien](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Damien)
