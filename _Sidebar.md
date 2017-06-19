@@ -4,4 +4,9 @@
       * [Crystal](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Crystal)
       * [Damien](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Damien)
       * [Hunter](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Hunter)
-      * [Teddy]()
+      * [Teddy](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Teddy)
+    * Villains
+    * NPCs
+* Enemies
+* Mechanics
+    * [Combat](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Combat)
