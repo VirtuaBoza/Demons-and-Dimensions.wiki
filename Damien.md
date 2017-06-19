@@ -1,3 +1,6 @@
+## Sprite Sheet
+![Damien's Sprite Sheet](http://gdurl.com/i4hd)
+
 ## Persona
 Race: White  
 Gender: Male  
