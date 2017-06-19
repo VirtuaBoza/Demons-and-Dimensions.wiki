@@ -1,3 +1,6 @@
+## Sprite Sheet
+![Crystal's Sprite Sheet](http://gdurl.com/QZUR)
+
 ## Persona
 Race: White  
 Gender: Female  
