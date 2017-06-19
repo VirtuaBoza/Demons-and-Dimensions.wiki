@@ -1,4 +1,5 @@
 [Home](https://github.com/VirtuaBoza/DD/wiki)
+* [Story](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Story)
 * Characters
     * Player Characters
       * [Crystal](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Crystal)
@@ -18,5 +19,4 @@
 * Spells
     * Attacks
     * Buffs
-* Story
 * Worlds
