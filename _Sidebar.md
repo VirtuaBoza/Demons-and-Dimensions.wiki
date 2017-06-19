@@ -9,6 +9,7 @@
     * NPCs
 * Enemies
     * [Bat](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Bat)
+* Items
 * Mechanics
     * [Combat](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Combat)
 * Menus
