@@ -1,3 +1,6 @@
+## Sprite Sheet
+![Teddy's Sprite Sheet](http://gdurl.com/ekrb)
+
 ## Persona
 Race: Black  
 Gender: Male  
