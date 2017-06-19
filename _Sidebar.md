@@ -8,5 +8,6 @@
     * Villains
     * NPCs
 * Enemies
+    * [Bat](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Bat)
 * Mechanics
     * [Combat](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Combat)
