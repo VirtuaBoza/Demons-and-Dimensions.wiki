@@ -1,15 +1,15 @@
 ## Persona
-Race: White
-Gender: Female
-Age: 13
-Temperament: Studious and follows the rules
+Race: White  
+Gender: Female  
+Age: 13  
+Temperament: Studious and follows the rules  
 Other: Twin sister to Damien
 
 ## Character Base Stats
-Class: Mage (Borrows from: Cleric / Wizard / Bard / Sorcerer / Warlock)
-Speed: 6 spaces/turn
-HP: 7
-Hit Dice: d6
+Class: Mage (Borrows from: Cleric / Wizard / Bard / Sorcerer / Warlock)  
+Speed: 6 spaces/turn  
+HP: 7  
+Hit Dice: d6  
 Ability Scores:
 - STR: 8
 - DEX: 12
