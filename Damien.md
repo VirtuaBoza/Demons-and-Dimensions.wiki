@@ -1,8 +1,8 @@
 ## Persona
-Race: White
-Gender: Male
-Age: 13
-Temperament: Likes to be in charge
+Race: White  
+Gender: Male  
+Age: 13  
+Temperament: Likes to be in charge  
 Other: Twin brother to Crystal
 
 ## Character Base Stats
