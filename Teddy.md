@@ -2,7 +2,7 @@
 Race: Black  
 Gender: Male  
 Age: 14  
-Temperament: Seems like a brute, but underneath his hearty exterior is a heart of gold  
+Temperament: Seems like a brute, but underneath his hearty exterior is a tender heart  
 Other:
 
 ## Character Base Stats
