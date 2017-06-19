@@ -1,3 +1,6 @@
+## Sprite Sheet
+![Hunter's Sprite Sheet](http://gdurl.com/RC4e)
+
 ## Persona
 Race: TBD  
 Gender: Male  
