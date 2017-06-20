@@ -2,17 +2,17 @@
 ![Hunter's Sprite Sheet](http://gdurl.com/RC4e)
 
 ## Persona
-Race: TBD  
-Gender: Male  
-Age: 13  
-Temperament: Sarcastic  
-Other: Secretly in love with Crystal
+**Race**: TBD  
+**Gender**: Male  
+**Age**: 13  
+**Temperament**: Sarcastic  
+**Other**: Secretly in love with Crystal
 
 ## Character Base Stats
-Class: Thief (Borrows from: Rogue / Ranger / Druid)  
-Speed: 6  
-HP: 8  
-Hit Dice: d8  
+**Class**: Thief (Borrows from: Rogue / Ranger / Druid)  
+**Speed**: 6  
+**HP**: 8  
+**Hit Dice**: d8  
 
 |Ability|Score|
 |---|---|
@@ -23,7 +23,7 @@ Hit Dice: d8
 |WIS|9|
 |CHA|14|
 
-Throw Proficiencies: DEX, INT
+**Throw Proficiencies**: DEX, INT
 
 ## Starting Equipment
 TBD
