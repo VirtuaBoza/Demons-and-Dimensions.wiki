@@ -1,3 +1,26 @@
 The design of this mechanic is not complete
 
 Players gain XP from vanquishing foes (and probably from other things). There are 20 levels, and characters level up when they gain enough XP. Leveling up allows the player to increase that character's ability scores (and probably other things). Characters gain +1 to their proficiency bonus at levels 5, 9, 13, and 17.
+
+|XP|Level|Proficiency Bonus|
+|---|---|---|
+|0|1|2|
+|300|2|2|
+|900|3|2|
+|2700|4|2|
+|6500|5|3|
+|14000|6|3|
+|23000|7|3|
+|34000|8|3|
+|48000|9|4|
+|64000|10|4|
+|85000|11|4|
+|100000|12|4|
+|120000|13|5|
+|140000|14|5|
+|165000|15|5|
+|195000|16|5|
+|225000|17|6|
+|265000|18|6|
+|305000|19|6|
+|355000|20|6|
