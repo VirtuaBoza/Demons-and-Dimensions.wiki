@@ -2,17 +2,17 @@
 ![Damien's Sprite Sheet](http://gdurl.com/i4hd)
 
 ## Persona
-Race: White  
-Gender: Male  
-Age: 13  
-Temperament: Likes to be in charge  
-Other: Twin brother to Crystal
+**Race**: White  
+**Gender**: Male  
+**Age**: 13  
+**Temperament**: Likes to be in charge  
+**Other**: Twin brother to Crystal
 
 ## Character Base Stats
-Class: TBD  
-Speed: TBD  
-HP: TBD  
-Hit Dice: TBD  
+**Class**: TBD  
+**Speed**: TBD  
+**HP**: TBD  
+**Hit Dice**: TBD  
 
 |Ability|Score|
 |---|---|
@@ -23,7 +23,7 @@ Hit Dice: TBD
 |WIS|TBD|
 |CHA|TBD|
 
-Throw Proficiencies: TBD
+**Throw Proficiencies**: TBD
 
 ## Starting Equipment
 TBD
