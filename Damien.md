@@ -13,13 +13,15 @@ Class: TBD
 Speed: TBD  
 HP: TBD  
 Hit Dice: TBD  
-Ability Scores:
-- STR: TBD
-- DEX: TBD
-- CON: TBD
-- INT: TBD
-- WIS: TBD
-- CHA: TBD
+
+|Ability|Score|
+|---|---|
+|STR|TBD|
+|DEX|TBD|
+|CON|TBD|
+|INT|TBD|
+|WIS|TBD|
+|CHA|TBD|
 
 Throw Proficiencies: TBD
 
