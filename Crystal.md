@@ -12,7 +12,8 @@ Other: Twin sister to Damien
 Class: Mage (Borrows from: Cleric / Wizard / Bard / Sorcerer / Warlock)  
 Speed: 6 spaces/turn  
 HP: 7  
-Hit Dice: d6  
+Hit Dice: d6
+
 |Ability|Score|
 |---|---|
 |STR|8|
