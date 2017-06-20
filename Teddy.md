@@ -13,13 +13,16 @@ Class: Warrior (Borrows from: Fighter / Monk / Barbarian / Paladin)
 Speed: 5  
 HP: 13  
 Hit Dice: d10  
-Ability Scores:
-- STR: 17
-- DEX: 13
-- CON: 16
-- INT: 8
-- WIS: 10
-- CHA: 12
+
+|Ability|Score|
+|---|---|
+|STR|17|
+|DEX|13|
+|CON|16|
+|INT|8|
+|WIS|10|
+|CHA|12|
+
 Throw Proficiencies: STR, CON
 
 ## Starting Equipment
