@@ -13,7 +13,7 @@
 * Items
     * Armor
     * Weapons
-* Mechanics
+* Mechanics and Systems
     * [Combat](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Combat)
     * [Leveling](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Leveling)
 * Menus
