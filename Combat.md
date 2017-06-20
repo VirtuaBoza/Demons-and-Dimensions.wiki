@@ -10,7 +10,12 @@ When it is a combatants turn, they can move as many tiles as they have movement 
 ## Actions
 When it is a combatants turn, they can take as many actions as they have action points until they end their turn. There are five action types:
 ### Attack
+Equipped weapons can be used to attack enemy combatants. If no weapons are equipped, player characters can perform an unarmed strike.
 ### Cast Spell
+TBD
 ### Buff
+TBD
 ### Equip
+The inventory is inaccessible during combat, but players can choose to change out their equipment during a character's turn at the cost of one action point. If a player exits the inventory panel without changing out any equipment, their action point is still available.
 ### Dodge
+Enemy combatants have a disadvantage when attacking characters who have dodged on their last turn, making the attack more likely to miss.
