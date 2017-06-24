@@ -1,54 +1,22 @@
 ## Melee
-### Dagger
-![Dagger](http://gdurl.com/F9mQ)  
-**Damage**: 1d4 piercing  
-**Other**: Finesse
 
-### Longspear
-![Longspear](http://gdurl.com/rnV8)  
-**Damage**: 1d6 piercing  
-**Other**: Reach
-
-### Longsword
-![Longsword](http://gdurl.com/eTZX)  
-**Damage**: 1d8 slashing  
-
-### Mace
-![Mace](http://gdurl.com/TtVe)  
-**Damage**: 1d6 bludgeoning  
-
-### Rapier
-![Rapier](http://gdurl.com/bnOu)  
-**Damage**: 1d8 piercing  
-**Other**: Finesse
-
-### Saber
-![Saber](http://gdurl.com/2Je9)  
-**Damage**: 1d6 slashing  
-**Other**: Finesse
-
-### Shortspear
-![Shortspear](http://gdurl.com/Iw-y)  
-**Damage**: 1d6 piercing   
-
-### Trident
-![Trident](http://gdurl.com/rjOj)  
-**Damage**: 1d8 piercing  
-**Other**: Reach
+|Weapon|Image|Damage|Damage Type|Properties|
+|---|:---:|---|---|---|
+|Dagger|![Dagger](http://gdurl.com/F9mQ)|1d4|Piercing|Finesse|
+|Longspear|![Longspear](http://gdurl.com/rnV8)|1d6|Piercing|Reach|
+|Longsword|![Longsword](http://gdurl.com/eTZX)|1d8|Slashing||
+|Mace|![Mace](http://gdurl.com/TtVe)|1d6|Bludgeoning||
+|Rapier|![Rapier](http://gdurl.com/bnOu)|1d8|Piercing|Finesse|
+|Saber|![Saber](http://gdurl.com/2Je9)|1d6|Slashing|Finesse|
+|Shortspear|![Shortspear](http://gdurl.com/Iw-y)|1d6|Piercing||
+|Trident|![Trident](http://gdurl.com/rjOj)|1d8|Piercing|Reach|
 
 ## Ranged
 
-### Longbow
-![Longbow](http://gdurl.com/h49a)  
-**Damage**: 1d8 piercing  
-**Range**: 14  
-**Other**: Two-handed
-
-### Shortbow
-![Shortbow](http://gdurl.com/lhVj)  
-**Damage**: 1d6 piercing  
-**Range**: 8  
-**Other**: Two-handed
+|Weapon|Image|Damage|Damage Type|Range|Properties|
+|---|:---:|---|---|---|---|
+|Longbow|![Longbow](http://gdurl.com/h49a)|1d8|Piercing|14|Two-handed|
+|Shortbow|![Shortbow](http://gdurl.com/lhVj)|1d6|Piercing|8|Two-handed|
 
 ## Properties
 ### Finesse
