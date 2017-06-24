@@ -54,5 +54,7 @@
 **Range**: 2
 
 ## Properties
-**Finesse**: Finesse weapons will utilize either Strength or Dexterity modifiers (whichever is greatest) for the attack and damage rolls.  
-**Two-handed**: A two-handed weapon will occupy both weapon slots.
+### Finesse
+Finesse weapons will utilize either Strength or Dexterity modifiers (whichever is greatest) for the attack and damage rolls.  
+### Two-handed
+A two-handed weapon will occupy both weapon slots.
