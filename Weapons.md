@@ -13,20 +13,20 @@
 **Range**: 2
 
 ### Longsword
-**Damage**: 1d8 slashing
+**Damage**: 1d8 slashing  
 **Range**: 1  
 
 ### Mace
-**Damage**: 1d6 bludgeoning
+**Damage**: 1d6 bludgeoning  
 **Range**: 1  
 
 ### Rapier
-**Damage**: 1d8 piercing
+**Damage**: 1d8 piercing  
 **Range**: 1  
 **Other**: Finesse
 
 ### Saber
-**Damage**: 1d6 slashing
+**Damage**: 1d6 slashing  
 **Range**: 1  
 **Other**: Finesse
 
@@ -36,9 +36,9 @@
 **Other**: Two-handed
 
 ### Shortspear
-**Damage**: 1d6 piercing
+**Damage**: 1d6 piercing  
 **Range**: 1  
 
 ### Trident
-**Damage**: 1d8 piercing
+**Damage**: 1d8 piercing  
 **Range**: 2
