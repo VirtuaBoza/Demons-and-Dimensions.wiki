@@ -19,7 +19,7 @@
 |Shortbow|![Shortbow](http://gdurl.com/lhVj)|1d6|Piercing|8|Two-handed|
 
 ## Damage
-The amount of damage dealt is determined by the number of die rolls and the result of a roll ranging from 1 to the maximum number of the die type. Ex: 1d6 = 1 roll of a die with 6 sides (range: 1-6)
+The amount of damage dealt is determined by the number of dice rolls and the roll of a die with some number of sides. Ex: 1d6 = 1 roll of a die with 6 sides (range: 1-6)
 
 ## Damage Type
 Enemies may be resistant or weak to a particular type of damage.
