@@ -11,7 +11,7 @@
 * Enemies
     * [Bat](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Bat)
 * Items
-    * Armor
+    * [Armor](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Armor)
     * [Weapons](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Weapons)
 * Mechanics and Systems
     * [Combat](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Combat)
