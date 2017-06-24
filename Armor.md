@@ -1,6 +1,5 @@
 ## Torso
-### Leather Armor
-![Leather armor](http://gdurl.com/Npnt)  
+### Leather Armor![Leather armor](http://gdurl.com/Npnt)  
 **AC**: 11 + Dex modifier
 
 ### Mail
