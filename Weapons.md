@@ -18,6 +18,12 @@
 |Longbow|![Longbow](http://gdurl.com/h49a)|1d8|Piercing|14|Two-handed|
 |Shortbow|![Shortbow](http://gdurl.com/lhVj)|1d6|Piercing|8|Two-handed|
 
+## Damage
+The amount of damage dealt is determined by the number of die rolls and the result of a roll ranging from 1 to the maximum number of the die type. Ex: 1d6 = 1 roll of a die with 6 sides (range: 1-6)
+
+## Damage Type
+Enemies may be resistant or weak to a particular type of damage.
+
 ## Properties
 ### Finesse
 Finesse weapons will utilize either Strength or Dexterity modifiers (whichever is greatest) for the attack and damage rolls.  
