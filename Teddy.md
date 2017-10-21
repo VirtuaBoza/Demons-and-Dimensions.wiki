@@ -1,6 +1,3 @@
-## Sprite Sheet
-![Teddy's Sprite Sheet](http://gdurl.com/ekrb)
-
 ## Persona 
 **Gender**: Male  
 **Age**: 14  
@@ -26,3 +23,6 @@
 
 ## Starting Equipment
 TBD
+
+## Sprite Sheet
+![Teddy's Sprite Sheet](http://gdurl.com/ekrb)
