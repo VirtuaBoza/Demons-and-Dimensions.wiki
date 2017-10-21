@@ -1,8 +1,7 @@
 ## Sprite Sheet
 ![Crystal's Sprite Sheet](http://gdurl.com/QZUR)
 
-## Persona
-**Race**: White  
+## Persona 
 **Gender**: Female  
 **Age**: 13  
 **Temperament**: Studious and follows the rules  
