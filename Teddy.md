@@ -1,8 +1,7 @@
 ## Sprite Sheet
 ![Teddy's Sprite Sheet](http://gdurl.com/ekrb)
 
-## Persona
-**Race**: Black  
+## Persona 
 **Gender**: Male  
 **Age**: 14  
 **Temperament**: Seems like a brute, but underneath his hearty exterior is a tender heart  
