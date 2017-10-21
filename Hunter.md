@@ -1,6 +1,3 @@
-## Sprite Sheet
-![Hunter's Sprite Sheet](http://gdurl.com/RC4e)
-
 ## Persona
 **Gender**: Male  
 **Age**: 13  
@@ -26,3 +23,6 @@
 
 ## Starting Equipment
 TBD
+
+## Sprite Sheet
+![Hunter's Sprite Sheet](http://gdurl.com/RC4e)
