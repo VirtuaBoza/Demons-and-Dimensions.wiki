@@ -2,7 +2,6 @@
 ![Damien's Sprite Sheet](http://gdurl.com/i4hd)
 
 ## Persona
-**Race**: White  
 **Gender**: Male  
 **Age**: 13  
 **Temperament**: Likes to be in charge  
