@@ -1,1 +1,1 @@
-This is where the story will go. I'm still figuring it out.
+Four young friends find themselves trapped in a dangerous fantasy world.
