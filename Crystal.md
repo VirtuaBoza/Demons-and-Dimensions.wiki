@@ -1,6 +1,3 @@
-## Sprite Sheet
-![Crystal's Sprite Sheet](http://gdurl.com/QZUR)
-
 ## Persona 
 **Gender**: Female  
 **Age**: 13  
@@ -26,3 +23,6 @@
 
 ## Starting Equipment
 TBD
+
+## Sprite Sheet
+![Crystal's Sprite Sheet](http://gdurl.com/QZUR)
