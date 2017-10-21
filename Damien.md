@@ -1,6 +1,3 @@
-## Sprite Sheet
-![Damien's Sprite Sheet](http://gdurl.com/i4hd)
-
 ## Persona
 **Gender**: Male  
 **Age**: 13  
@@ -26,3 +23,6 @@
 
 ## Starting Equipment
 TBD
+
+## Sprite Sheet
+![Damien's Sprite Sheet](http://gdurl.com/i4hd)
