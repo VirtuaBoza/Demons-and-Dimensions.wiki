@@ -1,1 +1,2 @@
-Four young friends find themselves trapped in a dangerous fantasy world.
+## High-Level
+Four young friends find themselves trapped in a dangerous fantasy world. Instead of pretending to be great warriors and mages, they discover that they must fight and cast spells to stay alive and find their way home.
