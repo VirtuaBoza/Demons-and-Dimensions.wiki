@@ -8,7 +8,8 @@
       * [Teddy](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Teddy)
     * Villains
     * NPCs
-* Enemies
+* Enemies (In order of difficulty)
+    * [Shrieker](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Shrieker)
     * [Bat](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Bat)
 * Items
     * [Armor](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Armor)
