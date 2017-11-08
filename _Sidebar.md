@@ -11,6 +11,7 @@
 * Enemies (In order of difficulty)
     * [Shrieker](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Shrieker)
     * [Bat](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Bat)
+    * [Giant Beetle](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Giant-Beetle)
 * Items
     * [Armor](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Armor)
     * [Weapons](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Weapons)
