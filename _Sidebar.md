@@ -39,6 +39,7 @@
     * [Weapons](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Weapons)
 * Mechanics and Systems
     * [Combat](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Combat)
+    * [Inventory](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Inventory)
     * [Leveling](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Leveling)
     * [Loot](https://github.com/VirtuaBoza/Demons-and-Dimensions/wiki/Loot-System)
 * Menus
