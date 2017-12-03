@@ -1,0 +1,1 @@
+The player has one inventory which stores collected items and from which they can equip any player character. Essentially, all of the player characters share one backpack.
